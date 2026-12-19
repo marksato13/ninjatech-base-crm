@@ -23,7 +23,7 @@ Orientada a eventos + colas de trabajo. Un lead cambia de etapa, se emite el eve
 
 | | |
 |---|---|
-| **Stack** | NestJS. BullMQ sobre Redis para colas. WebSocket para el tablero. |
+| **Stack** | FastAPI (núcleo de Ninja Tech, decisión T-11 del 19 dic 2026). Colas sobre Redis con Celery, la que recomienda T-10; la librería de colas está aún por confirmar. WebSocket para el tablero. |
 | **Base de datos** | PostgreSQL + Redis. |
 
 Detalle completo del tipo E:
@@ -44,7 +44,7 @@ https://github.com/marksato13/ninjatech-arquitectura/blob/main/02-ARQUITECTURAS/
 | Extra | Por que |
 |---|---|
 | **Motor de notificaciones** | Un solo sitio que decide que se envia, por que canal y a quien. |
-| **Colas de tareas** | BullMQ. Envios masivos y sincronizaciones sin congelar la pantalla. |
+| **Colas de tareas** | Celery sobre Redis (por confirmar). Envios masivos y sincronizaciones sin congelar la pantalla. |
 | **Integraciones y webhooks** | Cada una tras su adaptador (arquitectura hexagonal, Cockburn). |
 
 ---
