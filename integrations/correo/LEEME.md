@@ -1,0 +1,3 @@
+# integrations/correo
+
+Tras adaptador.

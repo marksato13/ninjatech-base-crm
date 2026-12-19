@@ -1,0 +1,3 @@
+# schemas
+
+Validacion compartida.
